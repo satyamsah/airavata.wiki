@@ -19,26 +19,30 @@ https://issues.apache.org/jira/browse/AIRAVATA-2522 (Links to an external site.)
 
 ### GO client for airavata
 
-1) install go by following : https://tecadmin.net/install-go-on-ubuntu/
-   
-   1) 1) lets say that the gopath is $HOME/Projects/Proj1/
-   1) 2) make sure to note down the `gopath` directory you set
 
-2) install thrift only from the repo by 'cloning' and 'following the README' in the follwing repo: 
+1) clone this repostory
+2) install `go` by following the link : https://tecadmin.net/install-go-on-ubuntu/
+   
+   2) 1) lets say that the gopath is $HOME/Projects/Proj1/
+   2) 2) make sure to note down the `gopath` directory you set
+
+3) install thrift only from the repo by 'cloning' and 'following the README' in the follwing repo: 
   "https://github.com/apache/thrift"
 
-3) create a directory named src under `$HOME/Projects/Proj1/` (which is gopath)
+4) create a directory named src under `$HOME/Projects/Proj1/` (which is gopath)
 
-4) copy all the go stubs in located in `thrift/lib/go/thrift` to `src` folder of gopath
+5) cd `src` and `mkdir -p git.apache.org/thrift.git/lib/go/thrift`
 
-5) go to `airavata/thrift-interface-descriptions/`
+6) copy all the go stubs located inside `thrift/lib/go/thrift` to `src` subfolder of `git.apache.org/thrift.git/lib/go/thrift`
 
-6) type thrift -r --gen go airavata-apis/airavata_api.thrift to genrate new folder `go-gen`
+7) go to `airavata/thrift-interface-descriptions/`
 
-7) copy all the go stubs generated in the `go-gen` folder to `src` folder of go-path
+8) type thrift -r --gen go airavata-apis/airavata_api.thrift to genrate new folder `go-gen`
 
-8) go to `airavata/thrift-interface-descriptions/`:
+9) copy all the go stubs generated in the `go-gen` folder to `src` folder of go-path
 
-9) run *.go
+10) go to `airavata/thrift-interface-descriptions/`:
+
+11) run *.go
 
 You will get the list of projects
