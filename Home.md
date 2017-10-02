@@ -14,3 +14,32 @@ pull request number(119): https://github.com/apache/airavata/pull/119 (Links to 
 3. Jira story:
 
 https://issues.apache.org/jira/browse/AIRAVATA-2522 (Links to an external site.)Links to an external site.
+
+
+
+
+
+### GO client for airavata
+
+1) install go by following : https://tecadmin.net/install-go-on-ubuntu/
+   lets say that the gopath is $HOME/Projects/Proj1/
+   make sure to note down the `gopath` directory you set
+
+2 ) install thrift only from the repo by 'cloning' and 'following the README' in the follwing repo: 
+  "https://github.com/apache/thrift"
+
+3) create a directory named src under `$HOME/Projects/Proj1/` (which is gopath)
+
+4) copy all the go stubs in located in `thrift/lib/go/thrift` to `src` folder of gopath
+
+5) go to `airavata/thrift-interface-descriptions/`
+
+6) type thrift -r --gen go airavata-apis/airavata_api.thrift to genrate new folder `go-gen`
+
+7) copy all the go stubs generated in the `go-gen` folder to `src` folder of go-path
+
+go to airavata/thrift-interface-descriptions/:
+
+run *.go
+
+You will get the list of projects
