@@ -23,7 +23,7 @@ https://issues.apache.org/jira/browse/AIRAVATA-2522 (Links to an external site.)
 1) clone this repostory
 2) install `go` by following the link : https://tecadmin.net/install-go-on-ubuntu/
    
-   2) 1) lets say that the gopath is $HOME/Projects/Proj1/
+   2) 1) for example, lets say that the gopath is `$HOME/Projects/Proj1/`
    2) 2) make sure to note down the `gopath` directory you set
 
 3) install thrift only from the repo by 'cloning' and 'following the README' in the follwing repo: 
