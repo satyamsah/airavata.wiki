@@ -39,6 +39,6 @@ https://issues.apache.org/jira/browse/AIRAVATA-2522 (Links to an external site.)
 
 8) go to `airavata/thrift-interface-descriptions/`:
 
-run *.go
+9) run *.go
 
 You will get the list of projects
