@@ -24,13 +24,13 @@ https://issues.apache.org/jira/browse/AIRAVATA-2522 (Links to an external site.)
 1) clone this repostory
 2) install `go` by following the link : https://tecadmin.net/install-go-on-ubuntu/
    
-   2) 1) for example, lets say that the gopath is `$HOME/Projects/Proj1/`
+   2) 1) for example, lets say that the `gopath` is `$HOME/Projects/Proj1/`
    2) 2) make sure to note down the `gopath` directory you set
 
 3)  Thrift repo(external and separate). Keep this part external and separate from airavata directory. Install thrift by  'cloning' and 'following the README' in the following repo: 
   `"https://github.com/apache/thrift"`
 
-4) This is gopath directory: create a directory named src under `$HOME/Projects/Proj1/` (which is gopath)
+4) This is gopath directory: create a directory named `src` under `$HOME/Projects/Proj1/` (which is gopath)
 
 5) cd `src` and `mkdir -p git.apache.org/thrift.git/lib/go/thrift` to create subfolders 'git.apache.org/thrift.git/lib/go/thrift'
 
