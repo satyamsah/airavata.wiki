@@ -34,7 +34,7 @@ https://issues.apache.org/jira/browse/AIRAVATA-2522 (Links to an external site.)
 
 5) cd `src` and `mkdir -p git.apache.org/thrift.git/lib/go/thrift` to create subfolders 'git.apache.org/thrift.git/lib/go/thrift'
 
-6) copy all the go stubs located inside `thrift/lib/go/thrift` to `src` subfolder of `git.apache.org/thrift.git/lib/go/thrift`
+6) copy all the go stubs located inside `thrift/lib/go/thrift`(Thrift-directory) to `src` subfolder of `git.apache.org/thrift.git/lib/go/thrift`(gopath--src directory)
 
 7) Airavata-repo: go to `airavata/thrift-interface-descriptions/`
 
