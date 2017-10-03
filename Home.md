@@ -44,6 +44,8 @@ https://issues.apache.org/jira/browse/AIRAVATA-2522 (Links to an external site.)
 
 10) go to `airavata/thrift-interface-descriptions/`:
 
-11) type `go run *.go`
+11) type `chmod 777 buil.sh`
+
+12) type `./build.sh <your-testdrive-dev-username> <your-testdrive-dev-password>`
 
 You will get the list of projects
