@@ -44,8 +44,10 @@ https://issues.apache.org/jira/browse/AIRAVATA-2522 (Links to an external site.)
 
 10) go to `airavata/thrift-interface-descriptions/`:
 
-11) type `chmod 777 buil.sh`
+11) type `chmod 777 build.sh`
 
-12) type `./build.sh <your-testdrive-dev-username> <your-testdrive-dev-password>`
+12) type `./build.sh <your-testdrive-dev-username> <your-testdrive-dev-password>`. If you don't have account , contact me. I will share my credentials.
 
-You will get the list of projects
+13) You will get the list of projects in json format. Copy the json output
+
+14) Use any of the json formatter to see the result.
