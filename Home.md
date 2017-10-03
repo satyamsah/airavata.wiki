@@ -17,7 +17,8 @@ https://issues.apache.org/jira/browse/AIRAVATA-2522 (Links to an external site.)
 
 
 
-### GO client for airavata
+### GO client to get all the project under airavata
+
 
 
 1) clone this repostory
